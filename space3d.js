@@ -21,7 +21,7 @@ if (calm) open(1); else {
     if (v && !v.seeking && v.duration) { const t = now * (v.duration - .05); if (Math.abs(v.currentTime - t) > .012) v.currentTime = t; }
     raf = now === w && !(v && v.seeking) ? 0 : requestAnimationFrame(step); };
   const kick = () => { raf ||= requestAnimationFrame(step); };
-  new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); film(stage, 'img/door.mp4', x => { v = x; v.pause(); v.addEventListener('seeked', kick); kick(); }); } }, { rootMargin: '900px' }).observe(room);
+  new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); film(stage, matchMedia('(max-width:860px)').matches ? 'img/door_s.mp4' : 'img/door.mp4', x => { v = x; v.pause(); v.addEventListener('seeked', kick); kick(); }); } }, { rootMargin: '900px' }).observe(room);
   addEventListener('scroll', kick, { passive: true }); addEventListener('resize', kick); kick();
 }
 

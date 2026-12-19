@@ -68,7 +68,7 @@ section{padding:124px 0}
 /* 공간 */
 .space{padding-top:0;background:#1d1511;color:#f3eee6}
 .hero .ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
-.full.scrub{height:230vh}
+.full.scrub{height:190vh}
 .stage{position:sticky;top:84px;height:calc(100vh - 84px);height:calc(100svh - 84px);overflow:hidden;background:#120c09}
 .stage :is(img,video,canvas){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .stage canvas{cursor:grab;touch-action:pan-y;animation:in .6s;outline-offset:-4px}
